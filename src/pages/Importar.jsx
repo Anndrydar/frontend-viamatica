@@ -165,7 +165,7 @@ export default function Importar() {
           <p className="muted small">
             <Icon name="check" size={14} /> El archivo se lee en tu navegador: no se sube al servidor. Solo se envían las filas válidas, después de que las revises.
           </p>
-          <p className="muted small">
+          <p hidden className="muted small">
             <Icon name="check" size={14} /> Cada persona recibirá un correo para crear su propia contraseña. Nadie más la conocerá, ni siquiera tú.
           </p>
           <Link to="/usuarios" className="link small">Volver a usuarios</Link>

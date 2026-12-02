@@ -1,13 +1,12 @@
 # Frontend: gestión de usuarios (React)
 
-Aplicación de una sola página (SPA) en **React 19 + React Router 7 + Vite 8**, con JavaScript y CSS propio, sin librerías de UI. Consume la API del proyecto [`../backend`](../backend/README.md).
+Aplicación de una sola página (SPA) en **React 19 + React Router 7 + Vite 8**, con JavaScript y CSS propio, sin librerías de UI. Consume la API del repositorio [backend-viamatica](https://github.com/Anndrydar/backend-viamatica), donde también están las especificaciones del proyecto (`specs/`).
 
 ## Instalación
 
 Requisitos: Node.js 20 o superior y el backend en ejecución.
 
 ```bash
-cd frontend
 cp .env.example .env
 npm install
 npm run dev          # http://localhost:5173
@@ -23,6 +22,10 @@ En producción, el dominio donde se publique el frontend debe estar en `FRONTEND
 Pruebas (Vitest + Testing Library): `npm test`. Cubren el intérprete CSV, la validación de la carga masiva (`src/utils/*.test.js`) y el flujo del asistente montado dentro de `StrictMode` (`src/hooks/useImportacion.test.jsx`).
 
 Build de producción: `npm run build` (salida en `dist/`, archivos estáticos listos para cualquier servidor web o CDN).
+
+## Archivos de ejemplo
+
+La carpeta `docs/` tiene CSV para probar la carga masiva desde la interfaz (`usuarios_activacion.csv`, `usuarios_demo.csv`, `usuarios_ejemplo.csv`). Ninguno lleva contraseñas: cada usuario importado crea la suya con su enlace de activación.
 
 ## Estructura
 
