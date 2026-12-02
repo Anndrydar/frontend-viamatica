@@ -212,7 +212,7 @@ export default function Usuarios() {
                                 <Icon name="unlock" size={16} />
                               </button>
                             )}
-                            {/*u.pendiente_activacion && !u.es_administrador && (
+                            {u.pendiente_activacion && !u.es_administrador && (
                               <button
                                 type="button"
                                 hidden
@@ -223,7 +223,7 @@ export default function Usuarios() {
                               >
                                 <Icon name="mail" size={16} />
                               </button>
-                            )*/}
+                            )}
                             <button
                               type="button"
                               className="icon-btn"
